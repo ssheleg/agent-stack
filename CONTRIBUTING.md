@@ -113,3 +113,11 @@ Contributions are licensed under [MIT](LICENSE).
 
 The unrelated SEO contributor instructions replaced here remain available in the
 [0.25.4 snapshot](https://github.com/ssheleg/agent-stack/blob/7f0c2f942ded0c8922650883db7347d2cc695577/CONTRIBUTING.md).
+
+## Merging while hosted CI is unavailable
+
+Hosted CI (GitHub Actions) is not running for this repository at the moment, so the required status checks are
+switched off. A pull request is merged only when this repository's own checks were run locally on the pull request's
+head and passed. The pull request records the command, its exit code and the commit SHA, and the merge is pinned to
+that SHA (`gh pr merge --match-head-commit <sha>`). A check that did not run does not count as passing. The required
+checks come back when hosted CI runs again.
