@@ -1,3 +1,9 @@
+## v0.33.5: the X link opens the profile, not the follow dialog
+
+- **README's link to @sshlg93 is the profile itself.** It pointed at `x.com/intent/follow`, which
+  opens X's follow dialog instead of the profile; it now points at https://x.com/sshlg93, with the
+  visible text unchanged. Owner order of 2026-12-02, relayed by the Fabric CEO. Nothing else changes.
+
 ## v0.33.4: agent-harness advertises the prompt-and-tool audit, not the bare «аудит агента»
 
 Board row B-162 (family audit of 2026-11-11, finding A3), after the hub routed the new phrases
