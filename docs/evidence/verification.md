@@ -10,6 +10,12 @@ This file exists because its absence read as zero exposure. `sshlg-skills` board
 
 ---
 
+## Release candidate: v0.33.5 (2026-12-02)
+
+README's link to @sshlg93 points at `https://x.com/sshlg93` instead of `x.com/intent/follow`, the visible text
+unchanged (owner order of 2026-12-02, relayed by the Fabric CEO). Evidence: `git grep -n intent/follow` prints
+nothing on this tree, and `npm test` exits 0 on it. No skill text changes.
+
 ## Release candidate: v0.33.4 (2026-11-19)
 
 B-162: the agent-harness description advertises «аудит промпта и инструментов агента» in place
