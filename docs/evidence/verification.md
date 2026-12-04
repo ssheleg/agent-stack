@@ -10,6 +10,12 @@ This file exists because its absence read as zero exposure. `sshlg-skills` board
 
 ---
 
+## Release candidate: v0.33.6 (2026-12-04)
+
+Order 72185b98, the family's English-docs row. Evidence on the candidate tree: `python3 tools/lang/cyrillic_scan.py check .`
+exits 0 (fabric-workspace counted 23 living lines on 2026-12-03); 0.33.6 in every version place
+(4 files); the repository's `validate` workflow runs on the release PR in Forgejo.
+
 ## Release candidate: v0.33.5 (2026-12-02)
 
 README's link to @sshlg93 points at `https://x.com/sshlg93` instead of `x.com/intent/follow`, the visible text
